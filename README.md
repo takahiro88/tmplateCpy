@@ -6,8 +6,11 @@
 以下３つの環境変数を設定してから実行してください
 
 set JAMA_URL=https://ase-partner.jamacloud.com
-set JAMA_USER=ttakahashi
-set JAMA_PASS=PassWordXXX
+
+set JAMA_USER=ttakahashi　　
+
+set JAMA_PASS=PassWordXXX　　
+
 
 ## History
 
