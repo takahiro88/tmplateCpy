@@ -1,0 +1,13 @@
+auto_item_types.json
+auto_projects.json
+auto_rel_set_data.json
+auto_rel_types.json
+CreaateProjects.py
+base_auto_itemDiff.txt
+item_types.txt
+ProjectLists.xlsx
+set_credentials.bat
+.vscode/
+__pycache__/
+templateCpy.py
+auto_item_types.txt
