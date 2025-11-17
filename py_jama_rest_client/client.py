@@ -185,6 +185,42 @@ class JamaClient:
         JamaClient.__handle_response_status(response)
         return response.json()['meta']['id']
 
+    def get_project(self, proj_id):
+        """
+        This method will return a singular project of a specified id
+        Args:
+            proj_id: the id of the project to fetch
+
+        Returns: a dictonary object representing the project
+
+        """
+        resource_path = 'projects/' + str(proj_id)
+        try:
+            response = self.__core.get(resource_path)
+        except CoreException as err:
+            py_jama_rest_client_logger.error(err)
+            raise APIException(str(err))
+        JamaClient.__handle_response_status(response)
+        return response.json()['data']
+
+    def get_project_itemtypes(self, proj_id):
+        """
+        This method will return item types of a specified project id
+        Args:
+            proj_id: the id of the project to fetch
+
+        Returns: a dictonary object representing the project
+
+        """
+        resource_path = 'projects/' + str(proj_id) + '/itemtypes'
+        try:
+            response = self.__core.get(resource_path)
+        except CoreException as err:
+            py_jama_rest_client_logger.error(err)
+            raise APIException(str(err))
+        JamaClient.__handle_response_status(response)
+        return response.json()['data']
+
     def get_filter_results(self, filter_id, project_id=None, allowed_results_per_page=__allowed_results_per_page):
         """
         Get all results items for the filter with the specified ID

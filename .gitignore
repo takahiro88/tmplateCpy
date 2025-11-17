@@ -11,3 +11,7 @@ set_credentials.bat
 __pycache__/
 templateCpy.py
 auto_item_types.txt
+createTemplate1.py
+GetASPICEProject.py
+set_credentials_sample.bat
+set_credentials_sample2.bat
