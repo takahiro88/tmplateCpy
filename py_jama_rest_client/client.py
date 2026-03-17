@@ -1,6 +1,5 @@
 import json
 import logging
-
 from .core import Core, CoreException
 
 #Customized for baseline_cpy version
